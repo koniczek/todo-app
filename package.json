@@ -12,7 +12,7 @@
     "@open-wc/building-rollup": "^1.9.4",
     "deepmerge": "^4.2.2",
     "rimraf": "^3.0.2",
-    "rollup": "^2.38.5",
+    "rollup": "^2.80.0",
     "@web/dev-server": "^0.1.7"
   },
   "scripts": {
